@@ -1,0 +1,13 @@
+{
+  "itemGroup.leafmodneo": "Example Mod Tab",
+  "block.leafmodneo.example_block": "Example Block",
+  "item.leafmodneo.example_item": "Example Item",
+
+  "leafmodneo.configuration.title": "Leaf Mod Neo Configs",
+  "leafmodneo.configuration.section.leafmodneo.common.toml": "Leaf Mod Neo Configs",
+  "leafmodneo.configuration.section.leafmodneo.common.toml.title": "Leaf Mod Neo Configs",
+  "leafmodneo.configuration.items": "Item List",
+  "leafmodneo.configuration.logDirtBlock": "Log Dirt Block",
+  "leafmodneo.configuration.magicNumberIntroduction": "Magic Number Text",
+  "leafmodneo.configuration.magicNumber": "Magic Number"
+}
